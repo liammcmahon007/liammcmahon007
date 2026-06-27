@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there, I'm Liam McMahon 👋
 
-<!--
-**liammcmahon007/liammcmahon007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Full-Stack & Mobile Developer** based in **Belfast, Northern Ireland**, specializing in **C# .NET development**, **iOS & Android mobile apps**, **database migrations**, and **cloud server integrations**. 
 
-Here are some ideas to get you started:
+I also build and license **bespoke online ordering systems** for local restaurants and retail shops at a low, affordable monthly cost.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 About Me
+
+* 📍 Based in **Belfast**, Northern Ireland.
+* 🛠️ Specialized in **C# (.NET Core / MAUI), JavaScript (React / Node.js), iOS & Android development, and SQL Server**.
+* 🚀 Passionate about building robust backend databases, clean mobile frontends, and custom digital tools like **online ordering platforms for local shops and restaurants**.
+* ✍️ I regularly write technical articles sharing insights on database migrations, mobile development, and cloud sync.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+* **Languages:** C#, SQL, JavaScript (ES6+), Kotlin, Swift, HTML5, CSS3
+* **Frameworks & Tools:** .NET MAUI, ASP.NET Core, React, Node.js, Git
+* **Solutions:** Bespoke E-Commerce & Online Ordering Systems, Cloud Server Integrations, Database Migrations
+
+---
+
+### 📝 Featured Projects
+
+* **Bespoke Online Ordering Engine** — A complete custom booking and ordering platform deployed to local Belfast restaurants and boutique shops. Offers an alternative to expensive delivery apps with a low, flat monthly fee.
+* **Schema Migrator Core** — A high-performance library for relational database migrations and upgrade rollbacks in C#.
+
+---
+
+### 📫 Connect with Me
+
+* 💼 **LinkedIn:** [Liam McMahon - Full-Stack & Mobile Developer](https://linkedin.com)
+* 🌐 **Personal Website:** [liammcmahon.com](https://liammcmahon.com)
