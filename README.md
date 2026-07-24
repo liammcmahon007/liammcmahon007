@@ -33,4 +33,4 @@ I also build and license **bespoke online ordering systems** for local restauran
 ### 📫 Connect with Me
 
 * 💼 **LinkedIn:** [Liam McMahon - Full-Stack & Mobile Developer](https://linkedin.com)
-* 🌐 **Personal Website:** [liammcmahon.com](https://liammcmahon.com)
+* 🌐 **Personal Website:** [[liammcmahon.com](https://liammcmahon.uk/)]
