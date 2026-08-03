@@ -1,4 +1,4 @@
-# Hi there, I'm Liam McMahon 👋
+# Hi there, I'm Liam McMahon is a Full Stack Developer based in Belfast, Northern Ireland,
 
 I am a **Full-Stack & Mobile Developer** based in **Belfast, Northern Ireland**, specializing in **C# .NET development**, **iOS & Android mobile apps**, **database migrations**, and **cloud server integrations**. 
 
